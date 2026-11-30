@@ -9,6 +9,7 @@ Static landing page for **apps.onurkoc.net**, linking to:
 - https://settlement.onurkoc.net
 - https://joints.onurkoc.net
 - https://groundslide.onurkoc.net
+- https://rockwedge.onurkoc.net
 
 ## Hosting
 
